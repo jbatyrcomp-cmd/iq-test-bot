@@ -50,6 +50,11 @@ class handler(BaseHTTPRequestHandler):
     <p>Bot Vercel serverless muhitida muvaffaqiyatli ishlamoqda.</p>
     <p>O'zbek, Rus va Ingliz tillarida {len(SEED_QUESTIONS)} ta noyob savol va PDF sertifikat.</p>
     <div class="badge">Status: Online ✅</div>
+    <p style="margin-top:20px;">
+      <a href="/api/webhook?setup=1" style="color:#93c5fd;font-weight:600;text-decoration:none;">
+        🔗 Webhook'ni ulash / tekshirish →
+      </a>
+    </p>
   </div>
 </body>
 </html>""".encode("utf-8")
